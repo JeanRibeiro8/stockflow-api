@@ -8,7 +8,18 @@ from django.db import transaction
 from django.core.exceptions import ValidationError
 
 from products.models import Product
+from rest_framework import serializers
+
 from .models import StockMovement
+
+
+class StockMovementSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = StockMovement
+        fields = "__all__"
+        read_only_fields = ["created_at"]
+
+
 
 
 @transaction.atomic
