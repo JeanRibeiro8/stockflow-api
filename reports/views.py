@@ -10,5 +10,5 @@ class LowStockReportView(generics.ListAPIView):
 
     def get_queryset(self):
         return Product.objects.filter(
-            quantity__lte=models.F("min_stock")
-        )
+    quantity__lte=models.F("min_stock")
+).order_by("id")

@@ -13,7 +13,7 @@ from .services import register_stock_movement
 
 
 class StockMovementListView(generics.ListAPIView):
-    queryset = StockMovement.objects.all()
+    queryset = StockMovement.objects.all().order_by("id")
     serializer_class = StockMovementSerializer
 
 
