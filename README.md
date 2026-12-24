@@ -34,7 +34,6 @@ The project focuses on business rules, relational data modeling, transactional o
 
 </div>
 
-> **Live Demo:** []
 > **Repository:** [https://github.com/JeanRibeiro8/stockflow-api]
 
 ---
